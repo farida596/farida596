@@ -17,19 +17,7 @@ Internship notebooks covering feature audits, baseline scoring, model training, 
 
 ### Inside SmartSpend
 
-```mermaid
-flowchart TD
-    question["Finance question"] --> agent["Single agent · Supervisor · Swarm"]
-    agent --> tools["Shared Python finance tools"]
-    tools --> answer["Model writes the answer"]
-    classDef inputOutput fill:#172757,stroke:#6c92ff,color:#eef2ff,stroke-width:2px;
-    classDef orchestration fill:#382365,stroke:#a48aff,color:#f1ecff,stroke-width:2px;
-    classDef computation fill:#242e70,stroke:#859aff,color:#eef2ff,stroke-width:2px;
-    class question,answer inputOutput;
-    class agent orchestration;
-    class tools computation;
-    linkStyle default stroke:#787dff,stroke-width:2px;
-```
+<p align="center"><img src="https://github.com/farida596/farida596/blob/main/smartspend-flow.webp?raw=true" width="490" alt="SmartSpend flow. A finance question goes to a single agent, supervisor, or swarm. The orchestration calls shared Python finance tools and the model explains the tool results." /></p>
 
 The orchestration changes across the three experiments. Each uses the same finance functions to calculate results.
 
