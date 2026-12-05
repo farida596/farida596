@@ -10,18 +10,39 @@ I’m Farida, a **Computer & Communication Engineering student** at **Alexandria
 
 ## Experience
 
-- ![NTI](https://img.shields.io/badge/NTI-6040A5?style=flat-square) **Natural Language Processing Track** — Built text-processing pipelines, trained and evaluated sequence models and transformers, developed a chatbot, and deployed Streamlit prototypes.
-- ![FlyRank](https://img.shields.io/badge/FlyRank-294BA6?style=flat-square) **Machine Learning Track** — Engineered features and compared models to score and rank content opportunities.
-- ![CIB](https://img.shields.io/badge/CIB-6040A5?style=flat-square) **Generative AI Intern** — Explored applications of generative AI in banking and financial-services workflows.
-- ![Vortex AI](https://img.shields.io/badge/Vortex%20AI-294BA6?style=flat-square) **Machine Learning Intern** — Worked on preprocessing and model development for applied machine learning tasks.
-- ![Student ROV Project](https://img.shields.io/badge/Student%20ROV%20Project-6040A5?style=flat-square) **Computer Vision Engineer** — Built and tested underwater object detection and tracking, then integrated vision outputs with the navigation team.
+### National Telecommunication Institute (NTI)
+
+*Natural Language Processing Track*  
+Built text-processing pipelines, trained and evaluated sequence models and transformers, and developed a chatbot and Streamlit prototypes.
+
+### FlyRank
+
+*Machine Learning Track*  
+Engineered features and compared models to score and rank content opportunities.
+
+### CIB
+
+*Generative AI Intern*  
+Explored applications of generative AI in banking and financial-services workflows.
+
+### Vortex AI
+
+*Machine Learning Intern*  
+Worked on data preprocessing and model development for applied machine learning tasks.
+
+### Student ROV Project
+
+*Computer Vision Engineer*  
+Built and tested underwater object detection and tracking. Integrated the vision outputs with the navigation team.
 
 ## Technical toolkit
 
-- ![Programming and data](https://img.shields.io/badge/Programming%20and%20data-294BA6?style=flat-square) Python · SQL · pandas · NumPy
-- ![Model training and evaluation](https://img.shields.io/badge/Model%20training%20and%20evaluation-6040A5?style=flat-square) scikit-learn · PyTorch · TensorFlow · Keras
-- ![NLP and LLM agents](https://img.shields.io/badge/NLP%20and%20LLM%20agents-294BA6?style=flat-square) Hugging Face Transformers · LangGraph
-- ![Prototyping and development](https://img.shields.io/badge/Prototyping%20and%20development-6040A5?style=flat-square) Streamlit · Jupyter · Git
+| Area | Tools |
+| :--- | :--- |
+| **Data & code** | Python · SQL · pandas · NumPy |
+| **Modeling** | scikit-learn · PyTorch · TensorFlow · Keras |
+| **NLP & agents** | Hugging Face Transformers · LangGraph |
+| **Prototyping** | Streamlit · Jupyter · Git |
 
 ## Selected work
 
