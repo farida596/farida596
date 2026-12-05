@@ -4,11 +4,11 @@
 
 ## About me
 
-![GPA 3.94 out of 4.00](https://img.shields.io/badge/GPA%203.94%20out%20of%204.00-6040A5?style=flat-square) ![Class of 2028](https://img.shields.io/badge/Class%20of%202028-294BA6?style=flat-square)
+I’m Farida, a **Computer & Communication Engineering student** at **Alexandria National University**, in the **Class of 2028** with a **GPA of 3.94/4.00**.
 
-I’m Farida, a **Computer & Communication Engineering student** at **Alexandria National University**. I build applied machine learning and NLP systems in Python, with a focus on evaluating ranking models, text classifiers, and LLM tool use. I use Streamlit to turn model experiments into apps people can try.
+I work on applied machine learning and NLP in Python, with a focus on training and evaluating ranking models and text classifiers, and testing how LLM agents select tools.
 
-<p align="center"><img src="https://github.com/farida596/farida596/blob/main/ai-workflow.gif?raw=true" width="620" alt="AI workflow: prepare data, evaluate models, and build applications." /></p>
+<p align="center"><img src="https://github.com/farida596/farida596/blob/main/ml-evaluation-workflow.gif?raw=true" width="620" alt="Machine learning workflow: prepare data, train models, and benchmark their performance." /></p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-294BA6?style=flat-square)](https://www.linkedin.com/in/farida-mohamed-5a68b4315/) [![All repositories](https://img.shields.io/badge/All%20repositories-6040A5?style=flat-square)](https://github.com/farida596?tab=repositories)
 
@@ -98,14 +98,15 @@ Built and tested underwater object detection and tracking. Integrated the vision
 
 ## Technical toolkit
 
-<img src="https://github.com/farida596/farida596/blob/main/toolkit-panels.webp?raw=true" width="660" alt="Four tool groups: data and code, modeling, NLP and agents, and prototyping. Expand the list below for all tools." />
+<img src="https://github.com/farida596/farida596/blob/main/ml-toolkit-panels.webp?raw=true" width="660" alt="Four tool groups: data and code, modeling, NLP and agents, and engineering. Expand the list below for all tools." />
 
 <details>
 <summary><strong>View the full toolkit</strong></summary>
 
 - **Data and code** · Python, SQL, pandas, NumPy
 - **Modeling** · scikit-learn, PyTorch, TensorFlow, Keras
-- **NLP and agents** · Hugging Face Transformers, LangGraph
-- **Prototyping** · Streamlit, Jupyter, Git
+- **NLP and agents** · Hugging Face Transformers, LangChain, LangGraph, LlamaIndex
+- **Model experimentation** · Ollama for local inference, Streamlit for model demos
+- **Engineering workflow** · Jupyter, VS Code, Git, GitHub
 
 </details>
