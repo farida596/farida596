@@ -1,19 +1,24 @@
-<p align="center">
-  <img src="https://github.com/farida596/farida596/blob/main/profile-banner.webp?raw=true" width="1200" alt="Farida Mohamed · Applied AI &amp; Machine Learning" />
-</p>
+<img src="https://github.com/farida596/farida596/blob/main/portfolio-masthead.webp?raw=true" width="1200" alt="Farida Mohamed · Applied AI &amp; Machine Learning" />
 
-<p align="center"><strong>Building AI with Python, from model experiments to interactive apps.</strong></p>
-<p align="center">Computer &amp; Communication Engineering student · Alexandria National University</p>
-<p align="center"><a href="https://www.linkedin.com/in/farida-mohamed-5a68b4315/">LinkedIn ↗</a></p>
+I’m a Computer & Communication Engineering student at **Alexandria National University** (2028). I work on Python projects in applied machine learning, NLP, and LLM agents, with an emphasis on evaluating how models behave.
 
-## What I work on
+[LinkedIn](https://www.linkedin.com/in/farida-mohamed-5a68b4315/) · [All repositories](https://github.com/farida596?tab=repositories)
 
-🟣 **Machine learning** · Preparing data, engineering features, and comparing models for classification and ranking.
+## Selected work
 
-🟠 **NLP & generative AI** · Exploring transformers, sentiment analysis, chatbots, and language-model fine-tuning.
+**[SmartSpend](https://github.com/farida596/smartspend-ai-agent)** · LLM agents & evaluation  
+A personal-finance assistant that calls Python tools to analyze transactions, review budgets, and flag anomalies. The repo compares single-agent, supervisor, and swarm architectures against the same 11 prompts and records tool use and latency.
 
-🟢 **Interactive AI apps** · Turning model experiments into Streamlit apps people can try.
+**[DistilBERT Sentiment Classification](https://github.com/farida596/sentiment-analysis-transformers)** · NLP & transfer learning  
+Fine-tuned DistilBERT on SST-2 for binary sentiment classification with Hugging Face Transformers. The notebook follows the workflow from tokenization through evaluation.
 
-**Experience** · NLP at **NTI**, content ranking at **FlyRank**, and generative AI for banking at **CIB**.
+**[FlyRank ML Internship](https://github.com/farida596/flyrank-ml-internship)** · Search & ranking  
+Internship notebooks covering feature audits, baseline scoring, model training, and validation for content opportunity ranking.
 
-**Toolkit** · Python · SQL · scikit-learn · PyTorch · Hugging Face · Streamlit
+## Experience
+
+- **NTI, NLP Track** · Built text-processing and evaluation workflows, developed a chatbot, and deployed interactive prototypes with Streamlit.
+- **FlyRank, Machine Learning Track** · Engineered features and compared models for scoring content opportunities.
+- **CIB, Generative AI Intern** · Explored generative AI applications for banking and financial-services workflows.
+
+**Tools** · Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face Transformers, LangGraph, Streamlit
