@@ -14,6 +14,19 @@ I work on applied machine learning and NLP in Python, with a focus on training a
 
 ## Selected work
 
+### [Terms](https://github.com/farida596/Terms)
+
+[<img src="https://github.com/farida596/farida596/blob/main/project-terms.webp?raw=true" width="680" alt="Open Terms, a collaborative AI project for document analysis" />](https://github.com/farida596/Terms)
+
+A collaborative NTI graduation project that uses NLP and retrieval-augmented generation to help people review contracts and other legal documents.
+
+<details>
+<summary><strong>What Terms analyzes</strong></summary>
+
+Terms accepts PDFs, Word files, scanned images, and plain text. It identifies clauses and obligations and answers questions using the uploaded document as its source.
+
+</details>
+
 ### [SmartSpend](https://github.com/farida596/smartspend-ai-agent)
 
 [<img src="https://github.com/farida596/farida596/blob/main/project-smartspend.webp?raw=true" width="680" alt="Open SmartSpend, an LLM finance assistant" />](https://github.com/farida596/smartspend-ai-agent)
@@ -29,33 +42,16 @@ I compared single-agent, supervisor, and swarm designs in LangGraph. Each ran th
 
 </details>
 
-### [DistilBERT Sentiment Classification](https://github.com/farida596/sentiment-analysis-transformers)
+### [AI Tutor Platform](https://github.com/farida596/AI-Tutor-Platform)
 
-[<img src="https://github.com/farida596/farida596/blob/main/project-distilbert.webp?raw=true" width="680" alt="Open the DistilBERT sentiment classification notebook" />](https://github.com/farida596/sentiment-analysis-transformers)
+[<img src="https://github.com/farida596/farida596/blob/main/project-ai-tutor.webp?raw=true" width="680" alt="Open AI Tutor Platform, an interactive tutor that teaches from uploaded course material" />](https://github.com/farida596/AI-Tutor-Platform)
 
-Fine-tuned DistilBERT with Hugging Face Transformers on SST-2 for binary sentiment classification.
-
-<details>
-<summary><strong>What the notebook covers</strong></summary>
-
-The notebook goes from tokenization and model setup through fine-tuning and evaluation.
-
-[Open the notebook](https://github.com/farida596/sentiment-analysis-transformers/blob/main/Copy_of_Task_FineTuning.ipynb)
-
-</details>
-
-### [FlyRank ML Internship](https://github.com/farida596/flyrank-ml-internship)
-
-[<img src="https://github.com/farida596/farida596/blob/main/project-flyrank.webp?raw=true" width="680" alt="Open the FlyRank machine learning internship repository" />](https://github.com/farida596/flyrank-ml-internship)
-
-Internship notebooks on scoring and ranking content opportunities.
+An AI tutor that turns uploaded course materials into conversational lessons with spoken explanations, practice questions, and quizzes.
 
 <details>
-<summary><strong>What I worked on</strong></summary>
+<summary><strong>What a lesson can do</strong></summary>
 
-The work includes feature audits, baseline scoring, model training, and validation.
-
-[Browse the internship notebooks](https://github.com/farida596/flyrank-ml-internship/tree/main/work/notebooks)
+Learners can work from PDFs, Word documents, slide decks, or images. During a lesson, they can ask the tutor to repeat or simplify an explanation, give an example, or switch into practice or quiz mode.
 
 </details>
 
