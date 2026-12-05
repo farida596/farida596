@@ -2,41 +2,46 @@
 
 ## About me
 
-I’m Farida, a **Computer & Communication Engineering student** at **Alexandria National University**, graduating in **2028** with a current **GPA of 3.94/4.00**.
+![GPA 3.94 out of 4.00](https://img.shields.io/badge/GPA%203.94%20out%20of%204.00-6040A5?style=flat-square) ![Class of 2028](https://img.shields.io/badge/Class%20of%202028-294BA6?style=flat-square)
 
-I build applied machine learning and NLP systems in Python. I’m especially interested in how to evaluate them: whether a ranking model identifies useful opportunities, how a text classifier performs on held-out data, and whether an LLM agent chooses the right tool. I use Streamlit to turn model experiments into apps people can try.
+I’m Farida, a **Computer & Communication Engineering student** at **Alexandria National University**. I build applied machine learning and NLP systems in Python, with a focus on evaluating ranking models, text classifiers, and LLM tool use. I use Streamlit to turn model experiments into apps people can try.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2959C5?style=flat-square)](https://www.linkedin.com/in/farida-mohamed-5a68b4315/) [![All repositories](https://img.shields.io/badge/All%20repositories-6344B9?style=flat-square)](https://github.com/farida596?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-294BA6?style=flat-square)](https://www.linkedin.com/in/farida-mohamed-5a68b4315/) [![All repositories](https://img.shields.io/badge/All%20repositories-6040A5?style=flat-square)](https://github.com/farida596?tab=repositories)
 
 ## Experience
 
-- **NTI · Natural Language Processing Track** — Built text-processing pipelines, trained and evaluated sequence models and transformers, developed a chatbot, and deployed interactive prototypes with Streamlit.
-- **FlyRank · Machine Learning Track** — Prepared data, engineered features, and compared models to score and rank content opportunities.
-- **CIB · Generative AI Intern** — Explored how generative AI can support banking and financial-services workflows.
-- **Vortex AI · Machine Learning Intern** — Worked on data preprocessing and model development for applied machine learning tasks.
-- **Student ROV Project · Computer Vision Engineer** — Built and tested underwater object detection and tracking, then integrated vision outputs with the navigation team.
+- ![NTI](https://img.shields.io/badge/NTI-6040A5?style=flat-square) **Natural Language Processing Track** — Built text-processing pipelines, trained and evaluated sequence models and transformers, developed a chatbot, and deployed Streamlit prototypes.
+- ![FlyRank](https://img.shields.io/badge/FlyRank-294BA6?style=flat-square) **Machine Learning Track** — Engineered features and compared models to score and rank content opportunities.
+- ![CIB](https://img.shields.io/badge/CIB-6040A5?style=flat-square) **Generative AI Intern** — Explored applications of generative AI in banking and financial-services workflows.
+- ![Vortex AI](https://img.shields.io/badge/Vortex%20AI-294BA6?style=flat-square) **Machine Learning Intern** — Worked on preprocessing and model development for applied machine learning tasks.
+- ![Student ROV Project](https://img.shields.io/badge/Student%20ROV%20Project-6040A5?style=flat-square) **Computer Vision Engineer** — Built and tested underwater object detection and tracking, then integrated vision outputs with the navigation team.
 
 ## Technical toolkit
 
-- **Programming and data** · Python, SQL, pandas, NumPy
-- **Model training and evaluation** · scikit-learn, PyTorch, TensorFlow, Keras
-- **NLP and LLM agents** · Hugging Face Transformers, LangGraph
-- **Prototyping and development** · Streamlit, Jupyter, Git
+- ![Programming and data](https://img.shields.io/badge/Programming%20and%20data-294BA6?style=flat-square) Python · SQL · pandas · NumPy
+- ![Model training and evaluation](https://img.shields.io/badge/Model%20training%20and%20evaluation-6040A5?style=flat-square) scikit-learn · PyTorch · TensorFlow · Keras
+- ![NLP and LLM agents](https://img.shields.io/badge/NLP%20and%20LLM%20agents-294BA6?style=flat-square) Hugging Face Transformers · LangGraph
+- ![Prototyping and development](https://img.shields.io/badge/Prototyping%20and%20development-6040A5?style=flat-square) Streamlit · Jupyter · Git
 
 ## Selected work
 
-**[SmartSpend](https://github.com/farida596/smartspend-ai-agent)** · LLM agents & evaluation  
-A personal-finance assistant that calls Python tools to analyze transactions, review budgets, and flag anomalies. The repo compares single-agent, supervisor, and swarm architectures against the same 11 prompts and records tool use and latency.
+### [SmartSpend](https://github.com/farida596/smartspend-ai-agent)
 
-**[DistilBERT Sentiment Classification](https://github.com/farida596/sentiment-analysis-transformers)** · NLP & transfer learning  
-Fine-tuned DistilBERT on SST-2 for binary sentiment classification with Hugging Face Transformers. The notebook follows the workflow from tokenization through evaluation.
+<img src="https://github.com/farida596/farida596/blob/main/project-smartspend.webp?raw=true" width="540" alt="SmartSpend at a glance: finance requests flow to an agent and its tools." />
 
-**[FlyRank ML Internship](https://github.com/farida596/flyrank-ml-internship)** · Search & ranking  
+**LLM agents · Python · LangGraph**  
+A finance assistant that analyzes transactions, reviews budgets, and flags anomalies. I compared single-agent, supervisor, and swarm architectures across the same 11 prompts, recording tool use and latency.
+
+### [DistilBERT Sentiment Classification](https://github.com/farida596/sentiment-analysis-transformers)
+
+<img src="https://github.com/farida596/farida596/blob/main/project-distilbert.webp?raw=true" width="540" alt="Sentiment classification at a glance: text tokens go through DistilBERT to produce a sentiment prediction." />
+
+**NLP · Hugging Face Transformers · SST-2**  
+Fine-tuned DistilBERT for binary sentiment classification. The notebook covers tokenization, training, and evaluation.
+
+### [FlyRank ML Internship](https://github.com/farida596/flyrank-ml-internship)
+
+<img src="https://github.com/farida596/farida596/blob/main/project-flyrank.webp?raw=true" width="540" alt="Content opportunity ranking at a glance: features are scored to produce a ranked list." />
+
+**Applied machine learning · Feature engineering · Ranking**  
 Internship notebooks covering feature audits, baseline scoring, model training, and validation for content opportunity ranking.
-
-### Inside SmartSpend
-
-<p align="center"><img src="https://github.com/farida596/farida596/blob/main/smartspend-flow.webp?raw=true" width="490" alt="SmartSpend flow. A finance question goes to a single agent, supervisor, or swarm. The orchestration calls shared Python finance tools and the model explains the tool results." /></p>
-
-The orchestration changes across the three experiments. Each uses the same finance functions to calculate results.
-
